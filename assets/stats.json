@@ -1,77 +1,77 @@
 {
   "repos": 52,
-  "org_repos": 69,
-  "contributed": 28,
+  "org_repos": 70,
+  "contributed": 29,
   "stars": 6,
   "followers": 17,
-  "commits": 36493,
-  "contributions": 35167,
+  "commits": 36498,
+  "contributions": 35172,
   "since": 2022,
   "languages": [
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "percent": 23.63
+      "percent": 22.85
     },
     {
       "name": "HTML",
       "color": "#e34c26",
-      "percent": 17.6
+      "percent": 17.17
     },
     {
       "name": "Python",
       "color": "#3572A5",
-      "percent": 15.9
+      "percent": 15.88
     },
     {
       "name": "Shell",
       "color": "#89e051",
-      "percent": 12.88
+      "percent": 13.57
     },
     {
       "name": "CSS",
       "color": "#663399",
-      "percent": 8.28
+      "percent": 8.08
     },
     {
       "name": "PHP",
       "color": "#4F5D95",
-      "percent": 6.55
+      "percent": 6.49
     },
     {
       "name": "Batchfile",
       "color": "#C1F12E",
-      "percent": 3.21
-    },
-    {
-      "name": "TypeScript",
-      "color": "#3178c6",
-      "percent": 2.5
-    },
-    {
-      "name": "Dockerfile",
-      "color": "#384d54",
-      "percent": 2.27
+      "percent": 3.18
     },
     {
       "name": "Kotlin",
       "color": "#A97BFF",
-      "percent": 1.9
+      "percent": 2.82
+    },
+    {
+      "name": "TypeScript",
+      "color": "#3178c6",
+      "percent": 2.47
+    },
+    {
+      "name": "Dockerfile",
+      "color": "#384d54",
+      "percent": 2.25
     },
     {
       "name": "C#",
       "color": "#7355dd",
-      "percent": 0.82
+      "percent": 0.81
     },
     {
       "name": "C++",
       "color": "#f34b7d",
-      "percent": 0.79
+      "percent": 0.78
     },
     {
       "name": "Dart",
       "color": "#00B4AB",
-      "percent": 0.63
+      "percent": 0.62
     },
     {
       "name": "Vue",
@@ -81,17 +81,17 @@
     {
       "name": "Java",
       "color": "#b07219",
-      "percent": 0.57
+      "percent": 0.56
     },
     {
       "name": "Blade",
       "color": "#f7523f",
-      "percent": 0.48
+      "percent": 0.47
     },
     {
       "name": "SCSS",
       "color": "#c6538c",
-      "percent": 0.42
+      "percent": 0.41
     },
     {
       "name": "Hack",
@@ -165,12 +165,12 @@
     }
   ],
   "streak": {
-    "active_days": 764,
+    "active_days": 766,
     "first": "2022-02-23",
     "current": {
-      "days": 1,
+      "days": 3,
       "start": "2026-11-27",
-      "end": "2026-11-27"
+      "end": "2026-11-29"
     },
     "longest": {
       "days": 248,
