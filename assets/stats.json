@@ -4,8 +4,8 @@
   "contributed": 29,
   "stars": 6,
   "followers": 17,
-  "commits": 36509,
-  "contributions": 35183,
+  "commits": 36510,
+  "contributions": 35184,
   "since": 2022,
   "languages": [
     {
@@ -44,11 +44,6 @@
       "percent": 3.18
     },
     {
-      "name": "Kotlin",
-      "color": "#A97BFF",
-      "percent": 2.82
-    },
-    {
       "name": "TypeScript",
       "color": "#3178c6",
       "percent": 2.47
@@ -57,6 +52,16 @@
       "name": "Dockerfile",
       "color": "#384d54",
       "percent": 2.25
+    },
+    {
+      "name": "Kotlin",
+      "color": "#A97BFF",
+      "percent": 2.0
+    },
+    {
+      "name": "C",
+      "color": "#555555",
+      "percent": 0.89
     },
     {
       "name": "C#",
@@ -114,11 +119,6 @@
       "percent": 0.11
     },
     {
-      "name": "C",
-      "color": "#555555",
-      "percent": 0.07
-    },
-    {
       "name": "HLSL",
       "color": "#aace60",
       "percent": 0.04
@@ -165,9 +165,13 @@
     }
   ],
   "streak": {
-    "active_days": 769,
+    "active_days": 770,
     "first": "2022-02-23",
-    "current": null,
+    "current": {
+      "days": 1,
+      "start": "2026-12-06",
+      "end": "2026-12-06"
+    },
     "longest": {
       "days": 248,
       "start": "2024-12-05",
