@@ -9,9 +9,9 @@ text, tspan {white-space: pre;}
 <text x="15" y="30" fill="#24292f">- Languages (own + org repos, each repo weighted equally) ————————————————————————————————————————</text>
 <clipPath id="bar"><rect x="15" y="46" width="955" height="12" rx="6"/></clipPath>
 <g clip-path="url(#bar)">
-<rect x="15.00" y="46" width="223.97" height="12" fill="#f1e05a"/>
-<rect x="238.47" y="46" width="163.14" height="12" fill="#e34c26"/>
-<rect x="401.11" y="46" width="150.72" height="12" fill="#3572A5"/>
+<rect x="15.00" y="46" width="223.87" height="12" fill="#f1e05a"/>
+<rect x="238.37" y="46" width="163.14" height="12" fill="#e34c26"/>
+<rect x="401.01" y="46" width="150.82" height="12" fill="#3572A5"/>
 <rect x="551.33" y="46" width="128.95" height="12" fill="#89e051"/>
 <rect x="679.78" y="46" width="78.33" height="12" fill="#663399"/>
 <rect x="757.61" y="46" width="61.91" height="12" fill="#4F5D95"/>
@@ -23,11 +23,11 @@ text, tspan {white-space: pre;}
 <rect x="921.10" y="46" width="49.68" height="12" fill="#8b949e"/>
 </g>
 <circle cx="26" cy="85" r="6" fill="#f1e05a"/>
-<text x="40" y="90"><tspan class="key">JavaScript</tspan><tspan class="cc"> ......... </tspan><tspan class="value">23.40%</tspan></text>
+<text x="40" y="90"><tspan class="key">JavaScript</tspan><tspan class="cc"> ......... </tspan><tspan class="value">23.39%</tspan></text>
 <circle cx="26" cy="109" r="6" fill="#e34c26"/>
 <text x="40" y="114"><tspan class="key">HTML</tspan><tspan class="cc"> ............... </tspan><tspan class="value">17.03%</tspan></text>
 <circle cx="26" cy="133" r="6" fill="#3572A5"/>
-<text x="40" y="138"><tspan class="key">Python</tspan><tspan class="cc"> ............. </tspan><tspan class="value">15.73%</tspan></text>
+<text x="40" y="138"><tspan class="key">Python</tspan><tspan class="cc"> ............. </tspan><tspan class="value">15.74%</tspan></text>
 <circle cx="26" cy="157" r="6" fill="#89e051"/>
 <text x="40" y="162"><tspan class="key">Shell</tspan><tspan class="cc"> .............. </tspan><tspan class="value">13.45%</tspan></text>
 <circle cx="341" cy="85" r="6" fill="#663399"/>
