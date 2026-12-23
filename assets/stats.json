@@ -167,11 +167,7 @@
   "streak": {
     "active_days": 777,
     "first": "2022-02-23",
-    "current": {
-      "days": 3,
-      "start": "2026-12-20",
-      "end": "2026-12-22"
-    },
+    "current": null,
     "longest": {
       "days": 248,
       "start": "2024-12-05",
