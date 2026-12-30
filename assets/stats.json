@@ -1,82 +1,82 @@
 {
   "repos": 52,
-  "org_repos": 72,
-  "contributed": 29,
+  "org_repos": 73,
+  "contributed": 31,
   "stars": 7,
   "followers": 18,
-  "commits": 36669,
-  "contributions": 35343,
+  "commits": 36711,
+  "contributions": 35377,
   "since": 2022,
   "languages": [
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "percent": 24.05
+      "percent": 23.83
     },
     {
       "name": "HTML",
       "color": "#e34c26",
-      "percent": 16.93
+      "percent": 16.84
     },
     {
       "name": "Python",
       "color": "#3572A5",
-      "percent": 15.59
+      "percent": 16.26
     },
     {
       "name": "Shell",
       "color": "#89e051",
-      "percent": 13.33
+      "percent": 13.21
     },
     {
       "name": "CSS",
       "color": "#663399",
-      "percent": 8.05
+      "percent": 7.97
     },
     {
       "name": "PHP",
       "color": "#4F5D95",
-      "percent": 6.37
+      "percent": 6.31
     },
     {
       "name": "Batchfile",
       "color": "#C1F12E",
-      "percent": 3.12
+      "percent": 3.09
     },
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "percent": 2.43
+      "percent": 2.41
     },
     {
       "name": "Dockerfile",
       "color": "#384d54",
-      "percent": 2.21
+      "percent": 2.19
     },
     {
       "name": "Kotlin",
       "color": "#A97BFF",
-      "percent": 1.96
+      "percent": 1.95
     },
     {
       "name": "C",
       "color": "#555555",
-      "percent": 0.87
+      "percent": 0.92
     },
     {
       "name": "C#",
       "color": "#7355dd",
-      "percent": 0.8
+      "percent": 0.79
     },
     {
       "name": "C++",
       "color": "#f34b7d",
-      "percent": 0.77
+      "percent": 0.76
     },
     {
       "name": "Dart",
       "color": "#00B4AB",
-      "percent": 0.61
+      "percent": 0.6
     },
     {
       "name": "Vue",
@@ -96,7 +96,7 @@
     {
       "name": "SCSS",
       "color": "#c6538c",
-      "percent": 0.41
+      "percent": 0.4
     },
     {
       "name": "Hack",
@@ -165,12 +165,12 @@
     }
   ],
   "streak": {
-    "active_days": 781,
+    "active_days": 783,
     "first": "2022-02-23",
     "current": {
-      "days": 4,
+      "days": 5,
       "start": "2026-12-27",
-      "end": "2026-12-30"
+      "end": "2026-12-31"
     },
     "longest": {
       "days": 248,

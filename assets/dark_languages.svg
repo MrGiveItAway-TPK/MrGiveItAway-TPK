@@ -9,41 +9,41 @@ text, tspan {white-space: pre;}
 <text x="15" y="30" fill="#c9d1d9">- Languages (own + org repos, each repo weighted equally) ————————————————————————————————————————</text>
 <clipPath id="bar"><rect x="15" y="46" width="955" height="12" rx="6"/></clipPath>
 <g clip-path="url(#bar)">
-<rect x="15.00" y="46" width="230.18" height="12" fill="#f1e05a"/>
-<rect x="244.68" y="46" width="162.18" height="12" fill="#e34c26"/>
-<rect x="406.36" y="46" width="149.38" height="12" fill="#3572A5"/>
-<rect x="555.24" y="46" width="127.80" height="12" fill="#89e051"/>
-<rect x="682.55" y="46" width="77.38" height="12" fill="#663399"/>
-<rect x="759.42" y="46" width="61.33" height="12" fill="#4F5D95"/>
-<rect x="820.26" y="46" width="30.30" height="12" fill="#C1F12E"/>
-<rect x="850.05" y="46" width="23.71" height="12" fill="#3178c6"/>
-<rect x="873.26" y="46" width="21.61" height="12" fill="#384d54"/>
-<rect x="894.36" y="46" width="19.22" height="12" fill="#A97BFF"/>
-<rect x="913.08" y="46" width="8.81" height="12" fill="#555555"/>
-<rect x="921.39" y="46" width="49.11" height="12" fill="#8b949e"/>
+<rect x="15.00" y="46" width="228.08" height="12" fill="#f1e05a"/>
+<rect x="242.58" y="46" width="161.32" height="12" fill="#e34c26"/>
+<rect x="403.40" y="46" width="155.78" height="12" fill="#3572A5"/>
+<rect x="558.68" y="46" width="126.66" height="12" fill="#89e051"/>
+<rect x="684.84" y="46" width="76.61" height="12" fill="#663399"/>
+<rect x="760.95" y="46" width="60.76" height="12" fill="#4F5D95"/>
+<rect x="821.21" y="46" width="30.01" height="12" fill="#C1F12E"/>
+<rect x="850.72" y="46" width="23.52" height="12" fill="#3178c6"/>
+<rect x="873.74" y="46" width="21.41" height="12" fill="#384d54"/>
+<rect x="894.65" y="46" width="19.12" height="12" fill="#A97BFF"/>
+<rect x="913.27" y="46" width="9.29" height="12" fill="#555555"/>
+<rect x="922.06" y="46" width="48.73" height="12" fill="#8b949e"/>
 </g>
 <circle cx="26" cy="85" r="6" fill="#f1e05a"/>
-<text x="40" y="90"><tspan class="key">JavaScript</tspan><tspan class="cc"> ......... </tspan><tspan class="value">24.05%</tspan></text>
+<text x="40" y="90"><tspan class="key">JavaScript</tspan><tspan class="cc"> ......... </tspan><tspan class="value">23.83%</tspan></text>
 <circle cx="26" cy="109" r="6" fill="#e34c26"/>
-<text x="40" y="114"><tspan class="key">HTML</tspan><tspan class="cc"> ............... </tspan><tspan class="value">16.93%</tspan></text>
+<text x="40" y="114"><tspan class="key">HTML</tspan><tspan class="cc"> ............... </tspan><tspan class="value">16.84%</tspan></text>
 <circle cx="26" cy="133" r="6" fill="#3572A5"/>
-<text x="40" y="138"><tspan class="key">Python</tspan><tspan class="cc"> ............. </tspan><tspan class="value">15.59%</tspan></text>
+<text x="40" y="138"><tspan class="key">Python</tspan><tspan class="cc"> ............. </tspan><tspan class="value">16.26%</tspan></text>
 <circle cx="26" cy="157" r="6" fill="#89e051"/>
-<text x="40" y="162"><tspan class="key">Shell</tspan><tspan class="cc"> .............. </tspan><tspan class="value">13.33%</tspan></text>
+<text x="40" y="162"><tspan class="key">Shell</tspan><tspan class="cc"> .............. </tspan><tspan class="value">13.21%</tspan></text>
 <circle cx="341" cy="85" r="6" fill="#663399"/>
-<text x="355" y="90"><tspan class="key">CSS</tspan><tspan class="cc"> ................. </tspan><tspan class="value">8.05%</tspan></text>
+<text x="355" y="90"><tspan class="key">CSS</tspan><tspan class="cc"> ................. </tspan><tspan class="value">7.97%</tspan></text>
 <circle cx="341" cy="109" r="6" fill="#4F5D95"/>
-<text x="355" y="114"><tspan class="key">PHP</tspan><tspan class="cc"> ................. </tspan><tspan class="value">6.37%</tspan></text>
+<text x="355" y="114"><tspan class="key">PHP</tspan><tspan class="cc"> ................. </tspan><tspan class="value">6.31%</tspan></text>
 <circle cx="341" cy="133" r="6" fill="#C1F12E"/>
-<text x="355" y="138"><tspan class="key">Batchfile</tspan><tspan class="cc"> ........... </tspan><tspan class="value">3.12%</tspan></text>
+<text x="355" y="138"><tspan class="key">Batchfile</tspan><tspan class="cc"> ........... </tspan><tspan class="value">3.09%</tspan></text>
 <circle cx="341" cy="157" r="6" fill="#3178c6"/>
-<text x="355" y="162"><tspan class="key">TypeScript</tspan><tspan class="cc"> .......... </tspan><tspan class="value">2.43%</tspan></text>
+<text x="355" y="162"><tspan class="key">TypeScript</tspan><tspan class="cc"> .......... </tspan><tspan class="value">2.41%</tspan></text>
 <circle cx="656" cy="85" r="6" fill="#384d54"/>
-<text x="670" y="90"><tspan class="key">Dockerfile</tspan><tspan class="cc"> .......... </tspan><tspan class="value">2.21%</tspan></text>
+<text x="670" y="90"><tspan class="key">Dockerfile</tspan><tspan class="cc"> .......... </tspan><tspan class="value">2.19%</tspan></text>
 <circle cx="656" cy="109" r="6" fill="#A97BFF"/>
-<text x="670" y="114"><tspan class="key">Kotlin</tspan><tspan class="cc"> .............. </tspan><tspan class="value">1.96%</tspan></text>
+<text x="670" y="114"><tspan class="key">Kotlin</tspan><tspan class="cc"> .............. </tspan><tspan class="value">1.95%</tspan></text>
 <circle cx="656" cy="133" r="6" fill="#555555"/>
-<text x="670" y="138"><tspan class="key">C</tspan><tspan class="cc"> ................... </tspan><tspan class="value">0.87%</tspan></text>
+<text x="670" y="138"><tspan class="key">C</tspan><tspan class="cc"> ................... </tspan><tspan class="value">0.92%</tspan></text>
 <circle cx="656" cy="157" r="6" fill="#8b949e"/>
-<text x="670" y="162"><tspan class="key">Other</tspan><tspan class="cc"> ............... </tspan><tspan class="value">5.09%</tspan></text>
+<text x="670" y="162"><tspan class="key">Other</tspan><tspan class="cc"> ............... </tspan><tspan class="value">5.05%</tspan></text>
 </svg>
