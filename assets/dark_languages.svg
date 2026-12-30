@@ -10,22 +10,22 @@ text, tspan {white-space: pre;}
 <clipPath id="bar"><rect x="15" y="46" width="955" height="12" rx="6"/></clipPath>
 <g clip-path="url(#bar)">
 <rect x="15.00" y="46" width="230.18" height="12" fill="#f1e05a"/>
-<rect x="244.68" y="46" width="162.28" height="12" fill="#e34c26"/>
-<rect x="406.45" y="46" width="149.38" height="12" fill="#3572A5"/>
-<rect x="555.34" y="46" width="127.80" height="12" fill="#89e051"/>
-<rect x="682.64" y="46" width="77.38" height="12" fill="#663399"/>
-<rect x="759.52" y="46" width="61.33" height="12" fill="#4F5D95"/>
-<rect x="820.35" y="46" width="30.30" height="12" fill="#C1F12E"/>
-<rect x="850.15" y="46" width="23.71" height="12" fill="#3178c6"/>
-<rect x="873.35" y="46" width="21.61" height="12" fill="#384d54"/>
-<rect x="894.46" y="46" width="19.22" height="12" fill="#A97BFF"/>
-<rect x="913.18" y="46" width="8.81" height="12" fill="#555555"/>
-<rect x="921.49" y="46" width="49.11" height="12" fill="#8b949e"/>
+<rect x="244.68" y="46" width="162.18" height="12" fill="#e34c26"/>
+<rect x="406.36" y="46" width="149.38" height="12" fill="#3572A5"/>
+<rect x="555.24" y="46" width="127.80" height="12" fill="#89e051"/>
+<rect x="682.55" y="46" width="77.38" height="12" fill="#663399"/>
+<rect x="759.42" y="46" width="61.33" height="12" fill="#4F5D95"/>
+<rect x="820.26" y="46" width="30.30" height="12" fill="#C1F12E"/>
+<rect x="850.05" y="46" width="23.71" height="12" fill="#3178c6"/>
+<rect x="873.26" y="46" width="21.61" height="12" fill="#384d54"/>
+<rect x="894.36" y="46" width="19.22" height="12" fill="#A97BFF"/>
+<rect x="913.08" y="46" width="8.81" height="12" fill="#555555"/>
+<rect x="921.39" y="46" width="49.11" height="12" fill="#8b949e"/>
 </g>
 <circle cx="26" cy="85" r="6" fill="#f1e05a"/>
 <text x="40" y="90"><tspan class="key">JavaScript</tspan><tspan class="cc"> ......... </tspan><tspan class="value">24.05%</tspan></text>
 <circle cx="26" cy="109" r="6" fill="#e34c26"/>
-<text x="40" y="114"><tspan class="key">HTML</tspan><tspan class="cc"> ............... </tspan><tspan class="value">16.94%</tspan></text>
+<text x="40" y="114"><tspan class="key">HTML</tspan><tspan class="cc"> ............... </tspan><tspan class="value">16.93%</tspan></text>
 <circle cx="26" cy="133" r="6" fill="#3572A5"/>
 <text x="40" y="138"><tspan class="key">Python</tspan><tspan class="cc"> ............. </tspan><tspan class="value">15.59%</tspan></text>
 <circle cx="26" cy="157" r="6" fill="#89e051"/>
