@@ -4,8 +4,8 @@
   "contributed": 31,
   "stars": 7,
   "followers": 18,
-  "commits": 36726,
-  "contributions": 35400,
+  "commits": 36761,
+  "contributions": 35436,
   "since": 2022,
   "languages": [
     {
@@ -61,7 +61,7 @@
     {
       "name": "C",
       "color": "#555555",
-      "percent": 0.92
+      "percent": 0.91
     },
     {
       "name": "C#",

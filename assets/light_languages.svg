@@ -19,8 +19,8 @@ text, tspan {white-space: pre;}
 <rect x="850.62" y="46" width="23.52" height="12" fill="#3178c6"/>
 <rect x="873.64" y="46" width="21.41" height="12" fill="#384d54"/>
 <rect x="894.55" y="46" width="19.12" height="12" fill="#A97BFF"/>
-<rect x="913.18" y="46" width="9.29" height="12" fill="#555555"/>
-<rect x="921.96" y="46" width="48.73" height="12" fill="#8b949e"/>
+<rect x="913.18" y="46" width="9.19" height="12" fill="#555555"/>
+<rect x="921.87" y="46" width="48.73" height="12" fill="#8b949e"/>
 </g>
 <circle cx="26" cy="85" r="6" fill="#f1e05a"/>
 <text x="40" y="90"><tspan class="key">JavaScript</tspan><tspan class="cc"> ......... </tspan><tspan class="value">23.83%</tspan></text>
@@ -43,7 +43,7 @@ text, tspan {white-space: pre;}
 <circle cx="656" cy="109" r="6" fill="#A97BFF"/>
 <text x="670" y="114"><tspan class="key">Kotlin</tspan><tspan class="cc"> .............. </tspan><tspan class="value">1.95%</tspan></text>
 <circle cx="656" cy="133" r="6" fill="#555555"/>
-<text x="670" y="138"><tspan class="key">C</tspan><tspan class="cc"> ................... </tspan><tspan class="value">0.92%</tspan></text>
+<text x="670" y="138"><tspan class="key">C</tspan><tspan class="cc"> ................... </tspan><tspan class="value">0.91%</tspan></text>
 <circle cx="656" cy="157" r="6" fill="#8b949e"/>
 <text x="670" y="162"><tspan class="key">Other</tspan><tspan class="cc"> ............... </tspan><tspan class="value">5.05%</tspan></text>
 </svg>
